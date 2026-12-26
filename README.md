@@ -1,5 +1,5 @@
 # Museum-exhibit-guard
-a system that monitor distance of visitor to the display item.
+// a system that monitor distance of visitor to the display item.
 
 #define BLYNK_TEMPLATE_ID "TMPL61ZR5fUgB"
 #define BLYNK_TEMPLATE_NAME "Museum Exhibit Guard"
